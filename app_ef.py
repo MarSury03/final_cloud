@@ -165,7 +165,7 @@ if archivo_pdf:
             cantidad = procesar_pdf(archivo_pdf, archivo_pdf.name)
             st.success(f"Procesado: {cantidad} fragmentos generados y PDF guardado.")
 
-st.subheader("💬 Pregunta sobre el contenido del PDF")
+st.subheader("💬 Puedes preguntar sobre el contenido del PDF subido")
 
 if "historial" not in st.session_state:
     st.session_state.historial = []
@@ -191,3 +191,4 @@ for msg in st.session_state.historial:
         st.chat_message("user").write(msg["texto"])
     else:
         st.chat_message("assistant").write(msg["texto"])
+
